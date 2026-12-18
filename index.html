@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="img/arista_logo.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -66,7 +66,7 @@
     
       <link rel="stylesheet" href="css/extra.css">
     
-    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -724,23 +724,23 @@
 
 <p><img alt="Image Placement" src="img/Arista_Logo_copy.png" /></p>
 <h1 id="arista-pacific-northwest-region-newsletter">Arista Pacific Northwest Region Newsletter<a class="headerlink" href="#arista-pacific-northwest-region-newsletter" title="Permanent link">&para;</a></h1>
-<p>Welcome to the November 2026 Newsletter for Arista customers in the U.S. Pacific Northwest Region! </p>
-<p>We welcome your feedback on the newsletter. If you have any ideas or suggestions on how to improve the newsletter, please reach out to <a href="mailto:msean@arista.com" target="_blank">msean@arista.com</a>.  </p>
+<p>Welcome to the Fall 2026 Newsletter for Arista customers in the U.S. Pacific Northwest Region! </p>
+<p>We welcome your feedback on the newsletter. If you have any ideas or suggestions on how to improve the newsletter, please reach out to <a href="mailto:pnw@arista.com" target="_blank">pnw@arista.com</a>.  </p>
 <hr />
 <h2 id="leadership-perspectives-recent-blogs-from-arista-leadership">Leadership Perspectives — Recent Blogs from Arista Leadership<a class="headerlink" href="#leadership-perspectives-recent-blogs-from-arista-leadership" title="Permanent link">&para;</a></h2>
 <div class="grid cards">
 <ul>
 <li>
+<p><strong>Real-Time AI Inferencing Demands a Distributed Front-End Network</strong>
+    ---
+    <em>Nov 17th, 2026: Tyson Lamoreaux and Brendan Gibbs describe a distributed front-end network approach for distributed inferencing. This post explores how Arista’s unified EOS architecture and expanded R4 routing portfolio deliver the secure, low-latency front-end network required to power it.</em></p>
+<p><a href="https://blogs.arista.com/blog/real-time-ai-inferencing" target="_blank">Read Blog</a></p>
+</li>
+<li>
 <p><strong>Next-Gen Scale-Up Networking for AI Fabrics</strong>
     ---
     <em>Oct 7th, 2026: Arihant Jain and Vijay Vusirikala detail Arista's open, Ethernet-based "Scale-Up" architecture that leverages the ESUN initiative and advanced liquid-cooled rack designs to link hundreds of AI accelerators into a single supercomputing instance without vendor lock-in.</em></p>
 <p><a href="https://blogs.arista.com/blog/next-gen-scale-up-networking-for-ai-fabrics" target="_blank">Read Blog</a></p>
-</li>
-<li>
-<p><strong>The Next Frontier for AI Fabrics: Scale Across Networking</strong>
-    ---
-    <em>Sep 22nd, 2026: Jayshree Ullal and Brendan Gibbs introduce Arista's Scale-Across strategy and REACH framework, demonstrating how the 7800 AI Spine and SRv6 unite geographically distributed data centers to bypass local power and space constraints for massive AI workloads.</em></p>
-<p><a href="https://blogs.arista.com/blog/the-next-frontier-for-ai-fabrics-scale-across-networking" target="_blank">Read Blog</a></p>
 </li>
 </ul>
 </div>
@@ -771,8 +771,8 @@ Arista provides not one, but two powerful, automated workflows to streamline thi
 <li>and the programmatic, CLI-driven approach using the ANTA PSIRT (Arista Network Test Automation) Feature</li>
 </ul>
 <p>In this article, we will discuss and outline the first approach, starting with CloudVision as a Service (CVaaS). Stay tuned next month for Part 2, which will include a detailed write up on the ANTA PSIRT approach.</p>
-<p><br></p>
-<p><strong>Part 1: Discovering and Remediating CVEs using CloudVision</strong></p>
+<p><br>
+<strong>Part 1: Discovering and Remediating CVEs using CloudVision</strong></p>
 <p>Let's start with an example scenario. It's a random Tuesday afternoon and you've just left your fourth meeting for the day. Your boss is growing concerned with the advancements of AI and how that will impact network security, and messages you asking you to detail exactly how you plan to keep the network hardened. Luckily for you, CloudVision is at your disposal. </p>
 <p>After doing some research, you learn that Arista (among all other vendors) is seeing an increase in CVEs impacting network devices due to advancements in AI based vulnerability detection methods. The first question we must answer is as follows:</p>
 <p><br></p>
@@ -781,16 +781,14 @@ Arista provides not one, but two powerful, automated workflows to streamline thi
 </blockquote>
 <p><br></p>
 <p>Since we have access to CloudVision, and have successfully onboarded all of our EOS devices, we can leverage the powerful "Event Notification" feature to answer this question. </p>
-<p>Events are generated when criteria for a specific issue is met, and are visible in a dedicated "Events" tab within CloudVision. </p>
-<p><br></p>
+<p>Events are generated when criteria for a specific issue is met, and are visible in a dedicated "Events" tab within CloudVision. 
+<br></p>
 <figure>
   <img alt="First Pic" src="img/Oct-26-1.png" />
 <br />
 <figcaption>CloudVision Events Page</figcaption>
 </figure>
-<p><br>
-We have the ability to configure alerting to 3rd party receivers when a new event impacts one or all of our devices (see screenshot below for list of 3rd party integrations). For this case, we will need to configure event notifications for "CVE Exposure." </p>
-<p><br></p>
+<p>We have the ability to configure alerting to 3rd party receivers when a new event impacts one or all of our devices (see screenshot below for list of 3rd party integrations). For this case, we will need to configure event notifications for "CVE Exposure." </p>
 <figure>
   <img alt="First Pic" src="img/Oct-26-2.png" />
 <br />
@@ -799,13 +797,11 @@ We have the ability to configure alerting to 3rd party receivers when a new even
 <p><br></p>
 <p>Detailed steps for configuring event notifications in CloudVision can be found at the following link: <a href="https://www.arista.io/help/articles/events-configure-notifications" target="_blank">CloudVision Event Notifications</a>.</p>
 <p>Once configured, anytime a new CVE is found to be impacting one of our Arista switches, we will receive an alert within the 3rd party source that we provisioned for alerts. Below is an example from Google Chat:</p>
-<p><br></p>
 <figure>
   <img alt="First Pic" src="img/Oct-26-3.png" />
 <br />
 <figcaption>CloudVision Event Notification Alert - Google Chat</figcaption>
 </figure>
-<p><br></p>
 <p>Knowing exactly when a new CVE is detected on a device is very powerful, but that leads us to the next question:</p>
 <p><br></p>
 <blockquote>
@@ -823,7 +819,6 @@ We have the ability to configure alerting to 3rd party receivers when a new even
 <li>EOS Version introduced</li>
 <li>EOS Version Fixed</li>
 </ul>
-<p><br></p>
 <figure>
   <img alt="First Pic" src="img/Oct-26-4.png" />
 <br />
@@ -841,31 +836,25 @@ We have the ability to configure alerting to 3rd party receivers when a new even
 <p>Here's where things get very interesting. Not only can CloudVision be used to orchestrate EOS software upgrades, we can orchestrate them in such a way so that they are hitless (completely invisible to end hosts with no impact to the network). </p>
 <p>Once we have identified the target version of EOS to upgrade to in order to remediate the CVE impact, we can then leverage the Software Management Studio to orchestrate the image upgrade.  The Studio is located within the Provisioning tab of CloudVision, and allows us to download the EOS image and assign it to a single device or group of devices all without leaving CloudVision. Gone are the days of navigating to the software download portal, downloading the .swi image to a USB stick, and manually upgrading switch by switch!</p>
 <p>For more information on the software management studio, see the following link: <a href="https://www.arista.io/help/articles/provisioning-studios-built-in-software" target="_blank">CloudVision Software Management Studio</a>.</p>
-<p><br></p>
 <figure>
   <img alt="First Pic" src="img/Oct-26-5.png" />
 <br />
 <figcaption>CloudVision Studios - Software Management Studio</figcaption>
 </figure>
-<p><br></p>
 <p>Once assigned, we submit the workspace in Studios and navigate to the prompted Change Control tab. Before executing, we must specify this upgrade as a SSU (Smart System Upgrade) in order to upgrade in a hitless fashion. We can do this using one of two methods, using a preconfigured change control template or via the Device Arguments section.</p>
 <p>Leveraging a hitless upgrade using a preconfigured Change Control Template is shown below. The template is the ideal approach, providing you with pre-set stages where Snapshots, or outputs of various show commands, can be integrated into the change control, as well as automatically designating the device for a hitless SSU upgrade. </p>
 <p>For more information on Change Control Templates, see the following link: <a href="https://www.arista.io/help/articles/provisioning-change-control-templates" target="_blank">Change Control Templates</a>.</p>
-<p><br></p>
 <figure>
   <img alt="First Pic" src="img/Oct-26-6.png" />
 <br />
 <figcaption>CloudVision Change Control Template</figcaption>
 </figure>
-<p><br></p>
 <p>Leveraging a hitless upgrade using the Device Arguments tab is shown below. This is the required approach if not leveraging a pre configured template.</p>
-<p><br></p>
 <figure>
   <img alt="First Pic" src="img/Oct-26-7.png" />
 <br />
 <figcaption>CloudVision Change Control - SSU Argument Option</figcaption>
 </figure>
-<p><br></p>
 <p>At this point, you may be asking yourself another question:</p>
 <p><br></p>
 <blockquote>
@@ -882,7 +871,6 @@ We have the ability to configure alerting to 3rd party receivers when a new even
 </blockquote>
 <p><br></p>
 <p>The answer to this question is the same approach to how we identify which CVEs are currently impacting our EOS devices. The Compliance Overview Dashboard in CloudVision will automatically update both once new CVEs are found, and once CVEs are remediated, all thanks to the real time streaming telemetry capabilities of Arista EOS and CloudVision. </p>
-<p>I hope you found this article helpful. Please stay tuned for Part 2 next month, where we will discuss identifying CVEs on EOS devices using the ANTA PSIRT Framework.</p>
 <hr />
 <h2 id="upcoming-events"><strong><em>Upcoming Events</em></strong><a class="headerlink" href="#upcoming-events" title="Permanent link">&para;</a></h2>
 <p>Arista hosts various events throughout the year for you! Members of our team organize these informative events to showcase Arista's ability to not only help improve your network, but to also assist by providing a set of tools to improve your operations!  </p>
@@ -918,43 +906,43 @@ We have the ability to configure alerting to 3rd party receivers when a new even
 <tbody>
 <tr>
 <td style="text-align: center;"><strong>EOS</strong></td>
-<td style="text-align: center;">4.33.11.2M <br> 4.37.0F</td>
-<td style="text-align: center;">November 3rd, 2026 <br> October 29th, 2026</td>
+<td style="text-align: center;">4.36.4M <br> 4.37.1F</td>
+<td style="text-align: center;">December 16, 2026 <br> December 18, 2026</td>
 </tr>
 <tr>
 <td style="text-align: center;"><strong>CVP</strong></td>
-<td style="text-align: center;">Portal 2026.3.0.1 <br> Appliance 7.2.0 <br> Sensor 1.4.3</td>
-<td style="text-align: center;">October 27th, 2026 <br> July 2nd, 2026 <br> September 3rd, 2026</td>
+<td style="text-align: center;">Portal 2026.3.1 <br> Appliance 7.2.0 <br> Sensor 1.4.4</td>
+<td style="text-align: center;">December 12, 2026 <br> July 2, 2026 <br> November 13, 2026</td>
 </tr>
 <tr>
 <td style="text-align: center;"><strong>TerminAttr</strong></td>
-<td style="text-align: center;">1.46.2</td>
-<td style="text-align: center;">October 12th, 2026</td>
+<td style="text-align: center;">1.47.0</td>
+<td style="text-align: center;">October 30, 2026</td>
 </tr>
 <tr>
 <td style="text-align: center;"><strong>CV-CUE</strong></td>
-<td style="text-align: center;">2026.3.0.1</td>
-<td style="text-align: center;">October 30th, 2026</td>
+<td style="text-align: center;">2026.3.1</td>
+<td style="text-align: center;">December 9, 2026</td>
 </tr>
 <tr>
 <td style="text-align: center;"><strong>WiFi AP</strong></td>
-<td style="text-align: center;">22.1.4F</td>
-<td style="text-align: center;">October 27th, 2026</td>
+<td style="text-align: center;">22.1.6F</td>
+<td style="text-align: center;">November 13, 2026</td>
 </tr>
 <tr>
-<td style="text-align: center;"><strong>VeloCloud SD-WAN</strong> <br>Orchestrator 7.0.0.2 <br> Gateway 7.0.0 <br> Edge 7.0.1</td>
-<td style="text-align: center;">August 21st, 2026 <br> July 3rd, 2026 <br> October 30th, 2026</td>
-<td style="text-align: center;"></td>
+<td style="text-align: center;"><strong>VeloCloud SD-WAN</strong></td>
+<td style="text-align: center;">Orchestrator 7.0.1.2 <br> Gateway 7.0.0 <br> Edge 7.0.1</td>
+<td style="text-align: center;">December 10, 2026 <br> July 3, 2026 <br> October 30, 2026</td>
 </tr>
 <tr>
 <td style="text-align: center;"><strong>DMF</strong></td>
-<td style="text-align: center;">8.9.1</td>
-<td style="text-align: center;">October 20th, 2026</td>
+<td style="text-align: center;">8.11.0</td>
+<td style="text-align: center;">December 3, 2026</td>
 </tr>
 <tr>
 <td style="text-align: center;"><strong>Arista NDR</strong></td>
-<td style="text-align: center;">5.3.5</td>
-<td style="text-align: center;">July 16th, 2025</td>
+<td style="text-align: center;">5.4.8</td>
+<td style="text-align: center;">June 2, 2025</td>
 </tr>
 </tbody>
 </table>
@@ -972,28 +960,28 @@ We have the ability to configure alerting to 3rd party receivers when a new even
 <tbody>
 <tr>
 <td style="text-align: center;"><strong>EOS</strong></td>
-<td style="text-align: center;">4.36.3.2M</td>
-<td style="text-align: center;">November 10th, 2026</td>
+<td style="text-align: center;">4.36.4M</td>
+<td style="text-align: center;">December 16, 2026</td>
 </tr>
 <tr>
 <td style="text-align: center;"><strong>CVP</strong></td>
-<td style="text-align: center;">Portal 2026.3.0.1 <br> Appliance 7.2.0 <br> Sensor 1.4.3</td>
-<td style="text-align: center;">October 27th, 2026 <br> July 2nd, 2026 <br> September 3rd, 2026</td>
+<td style="text-align: center;">Portal 2026.3.1 <br> Appliance 7.2.0 <br> Sensor 1.4.4</td>
+<td style="text-align: center;">December 12, 2026 <br> July 2, 2026 <br> November 13, 2026</td>
 </tr>
 <tr>
 <td style="text-align: center;"><strong>CV-CUE</strong></td>
-<td style="text-align: center;">2026.3.0.1</td>
-<td style="text-align: center;">October 30th, 2026</td>
+<td style="text-align: center;">2026.3.1</td>
+<td style="text-align: center;">December 9, 2026</td>
 </tr>
 <tr>
 <td style="text-align: center;"><strong>WiFi AP</strong></td>
 <td style="text-align: center;">21.6.1M-10</td>
-<td style="text-align: center;">October 29th, 2026</td>
+<td style="text-align: center;">October 29, 2026</td>
 </tr>
 <tr>
 <td style="text-align: center;"><strong>VeloCloud SD-WAN</strong></td>
-<td style="text-align: center;">Orchestrator 6.4.2.13 <br> Gateway 6.4.4.2 <br> Edge 6.4.4.2</td>
-<td style="text-align: center;">October 22nd, 2026 <br> November 9th, 2026 <br> November 9th, 2026</td>
+<td style="text-align: center;">Orchestrator 6.4.2.18 <br> Gateway 6.4.4.2 <br> Edge 6.4.5.0</td>
+<td style="text-align: center;">December 10, 2026 <br> November 9, 2026 <br> December 16, 2026</td>
 </tr>
 </tbody>
 </table>
@@ -1023,10 +1011,10 @@ We have the ability to configure alerting to 3rd party receivers when a new even
 </ul>
 <h3 id="field-notices"><strong>Field Notices</strong><a class="headerlink" href="#field-notices" title="Permanent link">&para;</a></h3>
 <ul>
-<li><strong>Access Point to Cloud connectivity transitioning to dual stack</strong> — <a href="https://www.arista.com/en/support/advisories-notices/field-notice/25059-field-notice-0145" target="_blank">Field Notice 0145</a> <br> <em>(November 10, 2026)</em></li>
-<li><strong>Change in Daylight Savings Time for some Canadian Provinces</strong> — <a href="https://www.arista.com/en/support/advisories-notices/field-notice/25022-field-notice-0144" target="_blank">Field Notice 0144</a> <br> <em>(November 3, 2026)</em></li>
-<li><strong>Connectivity update to CIP-enabled access points (APs)</strong> — <a href="https://www.arista.com/en/support/advisories-notices/field-notice/24852-field-notice-0143" target="_blank">Field Notice 0143</a> <br> <em>(October 29, 2026)</em></li>
-<li><strong>Issue triggering a reboot of the switch after 1042 days of uptime</strong> — <a href="https://www.arista.com/en/support/advisories-notices/field-notice/24836-field-notice-0142" target="_blank">Field Notice 0142</a> <br> <em>(October 15, 2026)</em></li>
+<li><strong>Access Point updated default maintenance version</strong> — <a href="https://www.arista.com/en/support/advisories-notices/field-notice/25290-field-notice-0152" target="_blank">Field Notice 0152</a> <br> <em>(December 15, 2026)</em></li>
+<li><strong>End of support for Internet Key Exchange version 1 (IKEv1) in Arista EOS</strong> — <a href="https://www.arista.com/en/support/advisories-notices/field-notice/25287-field-notice-0151" target="_blank">Field Notice 0151</a> <br> <em>(December 10, 2026)</em></li>
+<li><strong>Arista EOS is deprecating the SSH DSA algorithm</strong> — <a href="https://www.arista.com/en/support/advisories-notices/field-notice/25274-field-notice-0150" target="_blank">Field Notice 0150</a> <br> <em>(December 3, 2026)</em></li>
+<li><strong>Internet Key Exchange version 1 (IKEv1) deprecated in Arista Wi-Fi</strong> — <a href="https://www.arista.com/en/support/advisories-notices/field-notice/25230-field-notice-0149" target="_blank">Field Notice 0149</a> <br> <em>(December 1, 2026)</em></li>
 </ul>
 <p><br></p>
 <p><a class="md-button md-button--primary" href="https://www.arista.com/en/support/advisories-notices" target="_blank">View All of the Latest Advisories &amp; Notices</a></p>
@@ -1057,8 +1045,8 @@ We have the ability to configure alerting to 3rd party receivers when a new even
 <hr />
 <div style="background-color: #f8f9fa; border-left: 5px solid #004a99; padding: 20px; margin-top: 30px;">
   <h3 style="color: #004a99; margin-top: 0;">Let's Connect</h3>
-  <p>Thanks for reading! Your local Arista team is here to help you navigate your evolving network needs. Reach out anytime to msean@arista.com for more information or technical guidance. Until next month—stay connected!</p>
-  <a href="mailto:msean@arista.com" class="md-button md-button--primary">Contact Your Local Team</a>
+  <p>Thanks for reading! Your local Arista team is here to help you navigate your evolving network needs. Reach out anytime to <a href="mailto:pnw@arista.com">pnw@arista.com</a> for more information or technical guidance. Until next month—stay connected!</p>
+  <a href="mailto:pnw@arista.com" class="md-button md-button--primary">Contact Your Local Team</a>
 </div>
 
 
